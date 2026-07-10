@@ -1,11 +1,93 @@
-/* 
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
 
-*/
+.seconds-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 60px;
+  padding: 20px 40px;
+  background: #1f2933;
+  color: #fff;
+  border-radius: 8px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.counter-icon {
+  font-size: 28px;
+  color: #4dabf7;
+}
+
+.counter-number {
+  font-size: 48px;
+  font-weight: 700;
+  min-width: 60px;
+  text-align: right;
+}
+
+.counter-label {
+  font-size: 16px;
+  color: #9aa5b1;
+  align-self: flex-end;
+  margin-bottom: 8px;
+}
+
+.counter-page {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  padding-bottom: 40px;
+}
+
+.counter-controls {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.counter-section {
+  max-width: 340px;
+  margin: 32px auto 0;
+  padding: 20px;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+}
+
+.counter-section h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.counter-input {
+  width: 100px;
+  padding: 8px 10px;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn-control {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #4dabf7;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 4px;
+}
+
+.btn-control:hover {
+  background: #339af0;
+}
+
+.btn-control:disabled {
+  background: #ced4da;
+  cursor: not-allowed;
+}
+
+.alert-info {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #495057;
+}
